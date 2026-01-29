@@ -1,0 +1,17 @@
+Python 3.10+
+
+PyTorch
+
+scikit-learn
+
+pandas, numpy
+
+transformers
+
+yfinance
+
+ta (technical indicators)
+
+fastapi, uvicorn
+
+matplotlib
